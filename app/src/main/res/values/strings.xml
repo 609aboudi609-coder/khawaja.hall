@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">صالة الخواجة</string>
+    <string name="app_subtitle">نظام إدارة صالة الألعاب والترفيه</string>
+    <string name="nav_floor">الصالة</string>
+    <string name="nav_buffet">المقصف</string>
+    <string name="nav_debts">الديون</string>
+    <string name="nav_bookings">الحجوزات</string>
+    <string name="nav_tournaments">البطولات</string>
+    <string name="nav_ledger">الصندوق</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="currency_syp">ل.س</string>
+    <string name="status_available">فاضي</string>
+    <string name="status_busy">مشغول</string>
+    <string name="status_reserved">محجوز</string>
+    <string name="status_ending_soon">أوشك على الانتهاء</string>
+    <string name="status_expired">انتهى الوقت</string>
+    <string name="offline_badge">يعمل دون إنترنت</string>
+</resources>

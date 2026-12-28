@@ -1,0 +1,6 @@
+{
+  "name": "صالة الخواجة",
+  "description": "نظام متكامل لإدارة صالة الألعاب الرياضية والترفيهية دون إنترنت بالليرة السورية مع خريطة تفاعلية، مقصف، ديون، حجوزات، بطولات، وحسابات يومية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
